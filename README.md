@@ -95,3 +95,12 @@ Versions: Lean 4.30.0 (`leanprover/lean4:v4.30.0`), Mathlib at revision `c5ea003
 ## Citation
 
 See `CITATION.cff`. Please cite the title above, Vico Bonfioli, version 1.0.0.
+
+## Citation and licence
+
+CC-BY-4.0, author Vico Bonfioli. Any reuse of this repository or of part of it, including the Lean code and
+adaptations or ports of it, requires attribution in the form given in [`NOTICE.md`](NOTICE.md):
+
+> Vico Bonfioli, *The lonely runner conjecture for eight and nine runners: a kernel-checked proof*, Zenodo, https://doi.org/10.5281/zenodo.24359603. Source: https://github.com/ElVec1o/lonely-runner-eight-and-nine-runners.
+
+Anyone who uses or reproves a result stated here is asked to cite it in the same form.
